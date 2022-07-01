@@ -11,4 +11,70 @@
    * Beautiful / performant
    * Easy to update when new project will be added (no hard code of the content)
    * With a technology that I never tried (no ReactJS, Angular)
-   
+
+# Technically
+
+## First thoughts
+
+### Types of architecture
+
+#### 3 tier web application
+Presentation / Application / Data tier
+
+Front-end / Back-end / DB
+
+Classic integration, would work but too classy
+
+[[https://mobidev.biz/wp-content/uploads/2021/07/3-tier-web-architecture.jpg | width=500px]]
+
+
+#### Server Side Rendering (SSR)
+=> content is rended in the server side along-side the back-end
+
+Not a fan, seems a little bit old school
+
+[[https://mobidev.biz/wp-content/uploads/2021/07/ssr-web-app-architecture-diagram-1.jpg| width=500px]]
+
+#### SSG Static Site Generation
+Could be nice, need to check if adding new content would be easy
+
+Really fast 
+
+some stacks : Jekyll and Hugo, Gatsby, VuePress
+
+
+[[https://mobidev.biz/wp-content/uploads/2021/07/ssg-web-app-architecture-diagram-1-scaled.jpg| width=500px]]
+
+#### Single page application
+Could be nice but already done one
+
+[[https://mobidev.biz/wp-content/uploads/2021/07/spa-web-app-architecture-diagram.jpg| width=500px]]
+
+#### PWA
+Seems not cool as it used to, the goal is not to use any native feature so not usefull
+
+[[https://mobidev.biz/wp-content/uploads/2021/07/progressive-web-app-architecture-diagram.jpg| width=500px]]
+
+#### ISOMORPHIC
+Architecture seems really promising => really fast, nice UI/UX
+
+The stack has to be javascript 
+
+#### Hosting etc
+Will go for AWS cause why not and I need to create a full architecture with it
+
+[[https://mobidev.biz/wp-content/uploads/2021/07/aws-web-app-architecture-diagram.jpg| width=500px]]
+
+### Now what do we keep?
+* Full AWS hosting
+* More infos on ismorphic and SSG
+
+#### SSG also called jamstack
+Main idea => code something, pre-generated it and then served by a CDN
+[stacks that works with SSG](https://jamstack.org/generators/)
+
+Could definitely work with AWS see [here](https://medium.com/hackernoon/building-jamstack-applications-with-gatsby-and-aws-amplify-framework-d7e2b9e7117e) would work for authentification, add thinks in DB etc..
+
+
+# Sources
+[Architecture in web dev](https://mobidev.biz/blog/web-application-architecture-types)   
