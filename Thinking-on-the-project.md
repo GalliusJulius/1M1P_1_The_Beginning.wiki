@@ -78,3 +78,5 @@ Could definitely work with AWS see [here](https://medium.com/hackernoon/building
 
 # Sources
 [Architecture in web dev](https://mobidev.biz/blog/web-application-architecture-types)   
+[JamStack](https://jamstack.org)
+[Isometric vs Jamstack](https://www.netlify.com/blog/2017/06/06/jamstack-vs-isomorphic-server-side-rendering/)
