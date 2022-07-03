@@ -76,6 +76,13 @@ Main idea => code something, pre-generated it and then served by a CDN
 Could definitely work with AWS see [here](https://medium.com/hackernoon/building-jamstack-applications-with-gatsby-and-aws-amplify-framework-d7e2b9e7117e) would work for authentification, add thinks in DB etc..
 
 
+### Can't choose for the front-end
+
+Will start by the back-end, because: 
+* The need for the back-end is well defined
+* I already know for what tech I'm going for with the back-end
+* Because I like to start by the back-end!
+
 # Sources
 [Architecture in web dev](https://mobidev.biz/blog/web-application-architecture-types)   
 [JamStack](https://jamstack.org)
